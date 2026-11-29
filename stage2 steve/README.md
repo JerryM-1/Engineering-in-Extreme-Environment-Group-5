@@ -1,16 +1,14 @@
 # stage2 steve
 
-[Download stage2 steve.zip](./stage2%20steve.zip) (1.28 MB).
+## Steve's Stage 2 contribution
 
-Extract the ZIP to get the `stage2 steve` project folder. It contains:
+- Built liquid-filled cantilever models in Abaqus/CAE for lengths of 4, 10 and 20 m, using planar B23 Euler-Bernoulli beam elements.
+- Applied a fixed root and free tip, with LNG represented as distributed nonstructural mass.
+- Completed 12 modal analyses using 10, 20, 40 and 80 elements for each length to assess mesh convergence.
+- Identified the first six bending frequencies and mode shapes for each length, excluding axial modes.
+- Compared the Abaqus frequencies and mode shapes with the analytical Euler-Bernoulli solution.
+- Organised the Abaqus model database, input decks, native results, scripts and selected outputs for reproducibility.
 
-- Abaqus CAE, INP, ODB and DAT files for all 12 length/mesh cases, plus the original model and postprocessing scripts.
-- James's original ANSYS APDL input and result CSV.
-- Combined frequency and mesh-convergence tables, and three selected figures.
-- A portable result-rebuilding script and a short README with settings, run instructions and contributions.
+[Download stage2 steve.zip](./stage2%20steve.zip). Extract the archive and follow its README for viewing the results and rerunning the models.
 
-The ZIP contains 50 files. No report or presentation is included.
-
-From the extracted folder, `python rebuild_results.py` regenerates the tables using Python 3.10+ without extra packages. The README explains licensed Abaqus/ANSYS reruns and optional plotting dependencies.
-
-Archive integrity and a table rebuild after extraction to another location were checked. The commercial solvers were not rerun during packaging. Steve's Abaqus automation and this package were prepared with ChatGPT assistance; James's APDL input and CSV are unchanged.
+The Abaqus automation and package preparation were assisted by ChatGPT. Contributor attribution for the included comparison material is recorded inside the archive.
