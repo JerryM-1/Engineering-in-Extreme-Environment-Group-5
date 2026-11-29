@@ -9,6 +9,6 @@
 - Compared the Abaqus frequencies and mode shapes with the analytical Euler-Bernoulli solution.
 - Organised the Abaqus model database, input decks, native results, scripts and selected outputs for reproducibility.
 
-[Download stage2 steve.zip](./stage2%20steve.zip). Extract the archive and follow its README for viewing the results and rerunning the models.
+[Download stage2 steve.zip](./stage2%20steve.zip) (1.21 MB, 48 files). The archive contains only Steve's Abaqus models, scripts, results, analytical verification tables/figures and short run instructions. Extract it and follow its README for viewing the results and rerunning the models.
 
-The Abaqus automation and package preparation were assisted by ChatGPT. Contributor attribution for the included comparison material is recorded inside the archive.
+The Abaqus automation and package preparation were assisted by ChatGPT. The updated archive was checked by extracting it to another location and rebuilding its tables and figures; the Abaqus solver was not rerun during packaging.
